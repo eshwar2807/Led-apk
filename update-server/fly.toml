@@ -11,6 +11,8 @@ primary_region = "iad"  # pick the region nearest your users: fly platform regio
 # it). Read them at https://<app>.fly.dev/reelplay/reports?key=<REPORTS_KEY>.
 [env]
   REPORTS_DIR = "/data/reports"
+  # Carvelog, a separate app that shares this server: its release and reports (see carvelog.go).
+  CARVELOG_DIR = "/data/carvelog"
 
 [mounts]
   source = "reports"
